@@ -15,7 +15,7 @@ a Transformação linear realizada foi a seguinte
 x_min, y_min = valor da coordenada mínima dentre o banco de dados
 x_max, y_max = valor da coordenada máxima dentre o banco de dados
 
-x_diff = x_max - x_min.        y_diff = y_max - y_min
+x_diff = x_max - x_min              y_diff = y_max - y_min
 
 posicao_x_veiculo_mtrs = (posicao_veiculo_em_x_coord - x_diff)/x_max_coord
 posicao_y_veiculo_mtrs = (posicao_veiculo_em_y_coord - x_diff)/y_max_coord
