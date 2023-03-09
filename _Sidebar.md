@@ -1,10 +1,10 @@
 **# RESULTADOS**
 
-* # COORDENADAS
+Estes resultados sao obtidoS usando 8 indices no Rx
 
-![acuraciaveiculos com conexão LOS](https://user-images.githubusercontent.com/65310634/223999827-e03c471f-7fe3-4eab-a4d0-4f2d2d85d63e.png)
+![Screen Shot 2023-03-09 at 08 21 21](https://user-images.githubusercontent.com/65310634/224008714-5854f05d-90b2-44d2-ac0f-5c532c6442ee.png)
 
-* # LIDAR
 
-![acuracia_LIDAR com dados LOS](https://user-images.githubusercontent.com/65310634/224000187-8b7d77bc-98db-4ceb-99ea-6bf99e5ef5fc.png)
+
+
 
