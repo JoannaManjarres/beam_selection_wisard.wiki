@@ -21,4 +21,5 @@ Assim, cada episodio da base de dados, pussui uma matriz Qs com as posicoes de T
 Neste pre-processamento as coordenadas de cada veículo também foram "transformadas" em metros, a diferenca da primeira proposta as coordenadas no exio X foram segregadas em duas Linhas, (vide a figura a seguir) as coordenadas no exio Y, foram arredondadas a números inteiros, chegando num valor máximo de 120. seendo assim esta nova matriz Qs possui um tamanho de [2X120] e a posição de cada vehículo esta representada por '1' dentro de dita matriz.
 
 ![Screen Shot 2023-03-16 at 08 23 08](https://user-images.githubusercontent.com/65310634/225602273-dc80bdbf-8e5d-4629-ac7b-777ce7157d33.png)
+![Screen Shot 2023-03-16 at 08 45 50](https://user-images.githubusercontent.com/65310634/225607306-091620e3-2d37-45d4-a72a-0f711ccfcc15.png)
 
