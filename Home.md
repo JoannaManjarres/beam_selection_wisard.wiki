@@ -14,7 +14,6 @@ Sub-area de estudo = 23 X 250 m2
 
 Assim, cada episodio da base de dados, pussui uma matriz Qs com as posicoes de TODOS os veículos envolvidos, e junto a esta matriz é adicionada uma matriz do mesmo tamanho apenas com a posicao de veiculo com conexao ao TX.
 
-![Screen Shot 2023-03-16 at 08 21 16](https://user-images.githubusercontent.com/65310634/225601872-d206e90d-f4a2-4e38-b075-05c610fec1e1.png)
 ![Screen Shot 2023-03-16 at 08 41 27](https://user-images.githubusercontent.com/65310634/225606291-836601dd-aa1d-4c25-9790-b8f1712053f8.png)
 
 
