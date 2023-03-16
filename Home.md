@@ -7,14 +7,15 @@ São realizados diferentes pre-processamentos na busca da melhor acuracia que po
 As coordenadas de cada veículo foram "transformadas" em metros, com o intuito de criar uma grid chamada matriz Qs, esta matriz possui um tamanho de 23X250 e a posição de cada vehículo esta representada por '1' dentro de dita matriz.
 
 ![Screen Shot 2023-03-16 at 08 18 16](https://user-images.githubusercontent.com/65310634/225601187-fefce31d-0fac-4821-af36-07513cb41ae5.png)
+![Screen Shot 2023-03-16 at 08 34 26](https://user-images.githubusercontent.com/65310634/225604774-9b232d38-17e8-48de-93cb-5c8159245be9.png)
 
 A área de estudo = 337 X 202 m2
-
 Sub-area de estudo = 23 X 250 m2 
 
 Assim, cada episodio da base de dados, pussui uma matriz Qs com as posicoes de TODOS os veículos envolvidos, e junto a esta matriz é adicionada uma matriz do mesmo tamanho apenas com a posicao de veiculo com conexao ao TX.
 
 ![Screen Shot 2023-03-16 at 08 21 16](https://user-images.githubusercontent.com/65310634/225601872-d206e90d-f4a2-4e38-b075-05c610fec1e1.png)
+![Screen Shot 2023-03-16 at 08 41 27](https://user-images.githubusercontent.com/65310634/225606291-836601dd-aa1d-4c25-9790-b8f1712053f8.png)
 
 
 # PRE-PROCESSAMENTO DAS COORDENAS - MODIFICADO
