@@ -12,16 +12,7 @@ A área de estudo = 337 X 202 m2
 
 Sub-area de estudo = 23 X 250 m2 
 
-a Transformação linear realizada foi a seguinte 
-
-
-x_min, y_min = valor da coordenada mínima dentre o banco de dados
-x_max, y_max = valor da coordenada máxima dentre o banco de dados
-
-x_diff = x_max - x_min              y_diff = y_max - y_min
-
-posicao_x_veiculo_mtrs = (posicao_veiculo_em_x_coord - x_diff)/x_max_coord
-posicao_y_veiculo_mtrs = (posicao_veiculo_em_y_coord - x_diff)/y_max_coord
+Assim, cada episodio da base de dados, pussui uma matriz Qs com as posicoes de TODOS os veículos envolvidos, e junto a esta matriz é adicionada uma matriz do mesmo tamanho apenas com a posicao de veiculo com conexao ao TX.
 
 ![Screen Shot 2023-03-16 at 08 21 16](https://user-images.githubusercontent.com/65310634/225601872-d206e90d-f4a2-4e38-b075-05c610fec1e1.png)
 
