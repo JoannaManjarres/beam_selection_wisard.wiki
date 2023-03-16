@@ -22,3 +22,11 @@ x_diff = x_max - x_min              y_diff = y_max - y_min
 posicao_x_veiculo_mtrs = (posicao_veiculo_em_x_coord - x_diff)/x_max_coord
 posicao_y_veiculo_mtrs = (posicao_veiculo_em_y_coord - x_diff)/y_max_coord
 
+![Screen Shot 2023-03-16 at 08 21 16](https://user-images.githubusercontent.com/65310634/225601872-d206e90d-f4a2-4e38-b075-05c610fec1e1.png)
+
+
+# PRE-PROCESSAMENTO DAS COORDENAS - MODIFICADO
+Neste pre-processamento as coordenadas de cada veículo também foram "transformadas" em metros, a diferenca da primeira proposta as coordenadas no exio X foram segregadas em duas Linhas, (vide a figura a seguir) as coordenadas no exio Y, foram arredondadas a números inteiros, chegando num valor máximo de 120. seendo assim esta nova matriz Qs possui um tamanho de [2X120] e a posição de cada vehículo esta representada por '1' dentro de dita matriz.
+
+![Screen Shot 2023-03-16 at 08 23 08](https://user-images.githubusercontent.com/65310634/225602273-dc80bdbf-8e5d-4629-ac7b-777ce7157d33.png)
+
