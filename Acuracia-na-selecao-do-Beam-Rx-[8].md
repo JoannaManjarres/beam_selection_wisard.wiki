@@ -9,5 +9,8 @@
 # USANDO LiDAR
 
 # USANDO LiDAR + COORDENADAS - MATRIZ Qs [23X250]
+<img src="https://user-images.githubusercontent.com/65310634/224000843-ac6884c7-7544-4e17-89c6-7e725ca9cc08.png" width="280" height="200">
+<img src="https://user-images.githubusercontent.com/65310634/224000899-c7d63abe-85de-47f0-9060-3dde41ac9f61.png" width="280" height="200"><img src="https://user-images.githubusercontent.com/65310634/224003711-9f950897-c6bb-4ead-a74b-94b45c4ffc2c.png" width="280" height="200">
+
 
 # USANDO LiDAR + COORDENADAS - MATRIZ Qs [2X120]
