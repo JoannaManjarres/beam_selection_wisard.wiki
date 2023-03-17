@@ -6,4 +6,4 @@
 # LIDAR + COORDENAS (Matriz Qs [2X120])
 <img src="https://user-images.githubusercontent.com/65310634/225930938-64e85096-41c3-436c-a2a3-4cb6955bcedd.png" width="400" height="300">
 <img src="https://user-images.githubusercontent.com/65310634/225931021-9f6f8553-dc8a-418d-b584-932e6aceda33.png" width="400" height="300">
-
+<img src="https://user-images.githubusercontent.com/65310634/225936006-90c1f3a2-3b58-4e36-9423-860821471010.png" width="400" height="300">
