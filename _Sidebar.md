@@ -13,7 +13,8 @@ Estes resultados sao obtidos usando 32 indices no Tx
 ### As coordenadas foram pre-processadas em Qs[2X120]
 
 Estes resultados sao obtidos usando 8 indices no Rx
-<img width="294" alt="Screen Shot 2023-03-16 at 08 58 38" src="https://user-images.githubusercontent.com/65310634/225609949-30d1480e-f4b4-4de7-8f48-7a4e647b8a61.png">
+![Screen Shot 2023-03-17 at 14 59 56](https://user-images.githubusercontent.com/65310634/225982818-52d2b890-0e22-4779-afe7-61935369af3c.png)
+
 
 Estes resultados sao obtidos usando 32 indices no Tx
 <img width="283" alt="Screen Shot 2023-03-16 at 08 59 20" src="https://user-images.githubusercontent.com/65310634/225610135-2e316c00-ce59-4174-b9e2-73973242e466.png">
