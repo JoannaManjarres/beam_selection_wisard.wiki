@@ -8,5 +8,5 @@ RECEPTOR
 
 
 TRANSMISSOR
-<img width="736" alt="Screen Shot 2023-03-18 at 18 25 18" src="https://user-images.githubusercontent.com/65310634/226140851-94403bc6-044f-417c-8792-17757b80faa5.png">
-<img width="739" alt="Screen Shot 2023-03-18 at 18 26 15" src="https://user-images.githubusercontent.com/65310634/226140976-77b8c713-6f95-4dad-af26-c781dd646f89.png">
+<img src="https://user-images.githubusercontent.com/65310634/226140851-94403bc6-044f-417c-8792-17757b80faa5.png" width="400" height="250">
+<img src="https://user-images.githubusercontent.com/65310634/226140976-77b8c713-6f95-4dad-af26-c781dd646f89.png" width="400" height="250">
