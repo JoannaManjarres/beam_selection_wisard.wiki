@@ -15,11 +15,14 @@ TRANSMISSOR
 # DISTRIBUIÇÃO DOS BEAMS RELATIVOS À POSIÇÃO DAS COORDENADAS
 
 RECEPTOR
-<img src="https://user-images.githubusercontent.com/65310634/226385184-3d87bfbd-4fb0-46e7-bdd2-4969f6e8aa92.png" width="400" height="250">
-<img src="https://user-images.githubusercontent.com/65310634/226385198-cf8b66a2-edc6-4c4b-9e5e-4a08c01ac8f7.png" width="400" height="250">
+
+<img src="https://user-images.githubusercontent.com/65310634/226385198-cf8b66a2-edc6-4c4b-9e5e-4a08c01ac8f7.png" width="300" height="400">
+<img src="https://user-images.githubusercontent.com/65310634/226385184-3d87bfbd-4fb0-46e7-bdd2-4969f6e8aa92.png" width="300" height="400">
+
 
 
 TRANSMISSOR
-<img src="https://user-images.githubusercontent.com/65310634/226385226-bf21a9b5-c476-4ab8-b6f6-e26e6b37b32d.png" width="400" height="250">
-<img src="https://user-images.githubusercontent.com/65310634/226385259-0ee4f561-e8ce-4887-bac6-34b60e25ad21.png" width="400" height="250">
+
+<img src="https://user-images.githubusercontent.com/65310634/226385226-bf21a9b5-c476-4ab8-b6f6-e26e6b37b32d.png" width="600" height="600">
+<img src="https://user-images.githubusercontent.com/65310634/226385259-0ee4f561-e8ce-4887-bac6-34b60e25ad21.png" width="600" height="600">
 
