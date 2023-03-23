@@ -46,6 +46,7 @@ TRANSMISSOR
 # DISTRIBUIÇÃO DOS BEAMS RELATIVOS À POSIÇÃO DAS COORDENADAS EXTENDIDOS
 
 RECEPTOR
+
 <img src="https://user-images.githubusercontent.com/65310634/227187525-5c9b526e-6b3d-4098-9d59-7f205264c516.png" width="600" height="250">
 <img src="https://user-images.githubusercontent.com/65310634/227187542-59449c7f-8d6a-4975-adfc-160c13122683.png" width="600" height="250">
 
