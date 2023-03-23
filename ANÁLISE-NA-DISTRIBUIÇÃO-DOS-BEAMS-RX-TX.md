@@ -8,8 +8,8 @@ TRANSMISSOR
 
 # DISTRIBUIÇÃO DOS BEAMS RELATIVOS À POSIÇÃO DAS COORDENADAS
 
-<img src="https://user-images.githubusercontent.com/65310634/227179453-a2f8554b-b7d7-4267-8502-4e2e8e6b81ff.png" width="550" height="450">
-<img src="https://user-images.githubusercontent.com/65310634/227179476-eacaeab9-3c56-44f4-bc4d-ec0e1eddcd99.png" width="550" height="450">
+<img src="https://user-images.githubusercontent.com/65310634/227179453-a2f8554b-b7d7-4267-8502-4e2e8e6b81ff.png" width="550" height="350">
+<img src="https://user-images.githubusercontent.com/65310634/227179476-eacaeab9-3c56-44f4-bc4d-ec0e1eddcd99.png" width="550" height="350">
 
 # DISTRIBUIÇÃO DOS BEAMS RELATIVOS À POSIÇÃO DAS COORDENADAS EXTENDIDOS
 
