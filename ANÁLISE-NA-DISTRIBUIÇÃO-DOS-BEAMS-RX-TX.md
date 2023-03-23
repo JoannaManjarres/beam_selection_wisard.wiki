@@ -2,8 +2,8 @@
 
 TRANSMISSOR
 
-<img src="https://user-images.githubusercontent.com/65310634/227179059-613a099e-efe7-4cc3-8573-5c2486916941.png" width="400" height="250">
-<img src="https://user-images.githubusercontent.com/65310634/227179074-84ce7e1e-196d-4a90-93e1-c3d775f0ef24.png" width="400" height="250">
+<img src="https://user-images.githubusercontent.com/65310634/227179059-613a099e-efe7-4cc3-8573-5c2486916941.png" width="400" height="200">
+<img src="https://user-images.githubusercontent.com/65310634/227179074-84ce7e1e-196d-4a90-93e1-c3d775f0ef24.png" width="400" height="200">
 
 
 # DISTRIBUIÇÃO DOS BEAMS RELATIVOS À POSIÇÃO DAS COORDENADAS
