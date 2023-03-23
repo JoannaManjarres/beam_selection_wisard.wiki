@@ -13,8 +13,8 @@ TRANSMISSOR
 
 # DISTRIBUIÇÃO DOS BEAMS RELATIVOS À POSIÇÃO DAS COORDENADAS EXTENDIDOS
 
-<img src="https://user-images.githubusercontent.com/65310634/227185829-c593a867-d0e4-4215-8930-81a3a76f1692.png" width="600" height="300">
-<img src="https://user-images.githubusercontent.com/65310634/227185851-99d8b62e-bf50-4793-beb8-78286d6eddb4.png" width="600" height="300">
+<img src="https://user-images.githubusercontent.com/65310634/227185829-c593a867-d0e4-4215-8930-81a3a76f1692.png" width="600" height="250">
+<img src="https://user-images.githubusercontent.com/65310634/227185851-99d8b62e-bf50-4793-beb8-78286d6eddb4.png" width="600" height="250">
 
 ***
 # BEAM GERADOS COM CONFIGURACAO 32X8
