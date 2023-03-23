@@ -1,5 +1,18 @@
-# DISTRIBUIÇÃO DOS BEAMS TX - RX
-# GERADOS COM CONFIGURACAO 32X8
+# BEAM GERADOS COM CONFIGURACAO 1X8
+
+TRANSMISSOR
+
+<img src="https://user-images.githubusercontent.com/65310634/227179059-613a099e-efe7-4cc3-8573-5c2486916941.png" width="400" height="250">
+<img src="https://user-images.githubusercontent.com/65310634/227179074-84ce7e1e-196d-4a90-93e1-c3d775f0ef24.png" width="400" height="250">
+
+
+# DISTRIBUIÇÃO DOS BEAMS RELATIVOS À POSIÇÃO DAS COORDENADAS
+
+<img src="https://user-images.githubusercontent.com/65310634/227179453-a2f8554b-b7d7-4267-8502-4e2e8e6b81ff.png" width="400" height="450">
+<img src="https://user-images.githubusercontent.com/65310634/227179476-eacaeab9-3c56-44f4-bc4d-ec0e1eddcd99.png" width="400" height="450">
+
+***
+# BEAM GERADOS COM CONFIGURACAO 32X8
 
 RECEPTOR
 
@@ -11,7 +24,6 @@ TRANSMISSOR
 <img src="https://user-images.githubusercontent.com/65310634/226140851-94403bc6-044f-417c-8792-17757b80faa5.png" width="400" height="250">
 <img src="https://user-images.githubusercontent.com/65310634/226140976-77b8c713-6f95-4dad-af26-c781dd646f89.png" width="400" height="250">
 
-***
 
 # DISTRIBUIÇÃO DOS BEAMS RELATIVOS À POSIÇÃO DAS COORDENADAS
 
@@ -19,7 +31,6 @@ RECEPTOR
 
 <img src="https://user-images.githubusercontent.com/65310634/226385198-cf8b66a2-edc6-4c4b-9e5e-4a08c01ac8f7.png" width="400" height="450">
 <img src="https://user-images.githubusercontent.com/65310634/226385184-3d87bfbd-4fb0-46e7-bdd2-4969f6e8aa92.png" width="400" height="450">
-
 
 
 TRANSMISSOR
