@@ -43,3 +43,15 @@ TRANSMISSOR
 <img src="https://user-images.githubusercontent.com/65310634/226385259-0ee4f561-e8ce-4887-bac6-34b60e25ad21.png" width="500" height="400">
 <img src="https://user-images.githubusercontent.com/65310634/226385226-bf21a9b5-c476-4ab8-b6f6-e26e6b37b32d.png" width="500" height="400">
 
+# DISTRIBUIÇÃO DOS BEAMS RELATIVOS À POSIÇÃO DAS COORDENADAS EXTENDIDOS
+
+RECEPTOR
+<img src="https://user-images.githubusercontent.com/65310634/227187525-5c9b526e-6b3d-4098-9d59-7f205264c516.png" width="600" height="250">
+<img src="https://user-images.githubusercontent.com/65310634/227187542-59449c7f-8d6a-4975-adfc-160c13122683.png" width="600" height="250">
+
+TRANSMISSOR
+
+<img src="https://user-images.githubusercontent.com/65310634/227187624-9a581590-2b6d-4d77-9b52-b183f9135b78.png" width="600" height="250">
+<img src="https://user-images.githubusercontent.com/65310634/227187644-c6c75b93-f7e3-486f-85a2-83d0b1ef5eb1.png" width="600" height="250">
+
+
