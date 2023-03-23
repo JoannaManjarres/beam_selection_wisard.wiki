@@ -18,6 +18,12 @@ TRANSMISSOR
 
 ## COORDENAS (Matriz Qs [2X120])
 
+RECEPTOR
+
+<img src="https://user-images.githubusercontent.com/65310634/227198131-8d36309b-04b7-4117-b9ac-b40bfe72c598.png" width="280" height="200">
+<img src="https://user-images.githubusercontent.com/65310634/227198168-59cb01e2-805a-4a6e-a9b9-fb22bd788426.png" width="280" height="200">
+<img src="https://user-images.githubusercontent.com/65310634/227198186-d1bc53f1-b704-4d85-a8ba-acfc51485404.png" width="280" height="200">
+
 
 ## LIDAR
 
