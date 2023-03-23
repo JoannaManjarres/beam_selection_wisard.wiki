@@ -1,2 +1,27 @@
 # TRAIN
 
+## COORDENAS (Matriz Qs [23X250])
+
+RECEPTOR
+
+<img src="https://user-images.githubusercontent.com/65310634/227195960-da3d1c55-2c1a-4be6-b2e4-f4f0b1a59e2f.png" width="280" height="200">
+<img src="https://user-images.githubusercontent.com/65310634/227196014-109bd6b8-92af-4c1c-b290-1f04526d3d28.png" width="280" height="200">
+<img src="https://user-images.githubusercontent.com/65310634/227196031-31736e6e-33a4-43c0-b71a-2a77ebf37a6d.png" width="280" height="200">
+
+TRANSMISSOR
+<img src="https://user-images.githubusercontent.com/65310634/227197141-0a27bb8f-1ab1-4124-aed7-185b2e88de3d.png" width="280" height="200">
+<img src="https://user-images.githubusercontent.com/65310634/227197165-842f91fb-8d62-4dc0-84fd-f7ed2b7964de.png" width="280" height="200">
+<img src="https://user-images.githubusercontent.com/65310634/227197182-5b659b4e-735c-474f-8953-9cca712eb4b7.png" width="280" height="200">
+
+
+
+## COORDENAS (Matriz Qs [2X120])
+
+
+## LIDAR
+
+## LIDAR + COORDENAS (Matriz Qs [23X250])
+
+## LIDAR + COORDENAS (Matriz Qs [2X120])
+
+
