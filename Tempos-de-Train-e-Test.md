@@ -34,6 +34,18 @@ TRANSMISSOR
 
 ## LIDAR + COORDENAS (Matriz Qs [23X250])
 
+<img src="https://user-images.githubusercontent.com/65310634/227201240-06e3d777-43e0-4e1e-b89a-663787501ee5.png" width="280" height="200">
+<img src="https://user-images.githubusercontent.com/65310634/227201270-26ddbebe-7768-428f-95e3-324e57ca2ddb.png" width="280" height="200">
+
+
 ## LIDAR + COORDENAS (Matriz Qs [2X120])
+
+<img src="https://user-images.githubusercontent.com/65310634/227201181-ea5fcfcd-f93b-43a2-9822-0068be669e67.png" width="280" height="200">
+
+
+
+
+
+
 
 
