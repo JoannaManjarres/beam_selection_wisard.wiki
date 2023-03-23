@@ -16,8 +16,8 @@ TRANSMISSOR
 
 RECEPTOR
 
-<img src="https://user-images.githubusercontent.com/65310634/226140814-bfa4f37d-0d08-4b52-82bc-068b10703d1c.png" width="400" height="250">
-<img src="https://user-images.githubusercontent.com/65310634/226140822-2aeb7fc0-ceb7-49aa-b679-b24718e0d399.png" width="400" height="250">
+<img src="https://user-images.githubusercontent.com/65310634/226140814-bfa4f37d-0d08-4b52-82bc-068b10703d1c.png" width="300" height="450">
+<img src="https://user-images.githubusercontent.com/65310634/226140822-2aeb7fc0-ceb7-49aa-b679-b24718e0d399.png" width="300" height="450">
 
 TRANSMISSOR
 
