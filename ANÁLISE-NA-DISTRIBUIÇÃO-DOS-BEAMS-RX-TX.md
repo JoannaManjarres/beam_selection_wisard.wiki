@@ -1,5 +1,7 @@
 # BEAM GERADOS COM CONFIGURACAO 1X8
 
+## HISTOGRAMA DOS BEAMS
+
 TRANSMISSOR
 
 <img src="https://user-images.githubusercontent.com/65310634/227179059-613a099e-efe7-4cc3-8573-5c2486916941.png" width="400" height="200">
@@ -19,6 +21,8 @@ TRANSMISSOR
 ***
 # BEAM GERADOS COM CONFIGURACAO 32X8
 
+## HISTOGRAMA DOS BEAMS
+
 RECEPTOR
 
 <img src="https://user-images.githubusercontent.com/65310634/226140814-bfa4f37d-0d08-4b52-82bc-068b10703d1c.png" width="400" height="250">
@@ -30,7 +34,7 @@ TRANSMISSOR
 <img src="https://user-images.githubusercontent.com/65310634/226140976-77b8c713-6f95-4dad-af26-c781dd646f89.png" width="400" height="250">
 
 
-# DISTRIBUIÇÃO DOS BEAMS RELATIVOS À POSIÇÃO DAS COORDENADAS
+## DISTRIBUIÇÃO DOS BEAMS RELATIVOS À POSIÇÃO DAS COORDENADAS
 
 RECEPTOR
 
@@ -43,7 +47,7 @@ TRANSMISSOR
 <img src="https://user-images.githubusercontent.com/65310634/226385259-0ee4f561-e8ce-4887-bac6-34b60e25ad21.png" width="500" height="400">
 <img src="https://user-images.githubusercontent.com/65310634/226385226-bf21a9b5-c476-4ab8-b6f6-e26e6b37b32d.png" width="500" height="400">
 
-# DISTRIBUIÇÃO DOS BEAMS RELATIVOS À POSIÇÃO DAS COORDENADAS EXTENDIDOS
+## DISTRIBUIÇÃO DOS BEAMS RELATIVOS À POSIÇÃO DAS COORDENADAS EXTENDIDOS
 
 RECEPTOR
 
