@@ -19,7 +19,7 @@ TRANSMISSOR
 <img src="https://user-images.githubusercontent.com/65310634/227185851-99d8b62e-bf50-4793-beb8-78286d6eddb4.png" width="600" height="250">
 
 ***
-# BEAM GERADOS COM CONFIGURACAO 32X8
+# BEAM GERADOS COM CONFIGURACAO 8X32
 
 ## HISTOGRAMA DOS BEAMS
 
