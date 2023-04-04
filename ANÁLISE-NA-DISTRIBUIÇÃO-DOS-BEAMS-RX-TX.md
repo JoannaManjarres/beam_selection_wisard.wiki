@@ -1,4 +1,4 @@
-# BEAM GERADOS COM CONFIGURACAO 1X8
+# BEAM GERADOS COM CONFIGURAÇÃO 1X8
 
 ## HISTOGRAMA DOS BEAMS
 
@@ -19,7 +19,15 @@ TRANSMISSOR
 <img src="https://user-images.githubusercontent.com/65310634/227185851-99d8b62e-bf50-4793-beb8-78286d6eddb4.png" width="600" height="250">
 
 ***
-# BEAM GERADOS COM CONFIGURACAO 8X32
+# BEAM GERADOS COM CONFIGURAÇÃO 1X16
+<img src="https://user-images.githubusercontent.com/65310634/229934872-5d8cd58f-cac9-4e24-81dc-6a09e7a4ab88.png" width="400" height="200">
+<img src="https://user-images.githubusercontent.com/65310634/229934882-7743d603-c14d-4ced-9472-9fb880b738ea.png" width="400" height="200">
+
+
+***
+# BEAM GERADOS COM CONFIGURAÇÃO 8X32
+
+
 
 ## HISTOGRAMA DOS BEAMS
 
