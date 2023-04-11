@@ -17,7 +17,17 @@
 
 
 # 
-
+***
 <img src="https://user-images.githubusercontent.com/65310634/231272682-ae760540-2028-44da-b98c-ce5e6b261f8c.png" width="400" height="200">
 <img src="https://user-images.githubusercontent.com/65310634/231272295-b96b8186-0da8-4adb-a039-04775b0a1600.png" width="400" height="200">
 <img src="https://user-images.githubusercontent.com/65310634/231013850-0e8984de-1c32-41ce-b4c8-34dcd9cc0acb.png" width="400" height="200">
+
+***
+ARRAYS QUADRADOS
+<img src="https://user-images.githubusercontent.com/65310634/231273278-bc9ed7da-715f-4b17-a20b-5240abce20af.png" width="400" height="200">
+<img src="https://user-images.githubusercontent.com/65310634/231273303-21d90e9a-f572-4fa5-ae8b-abd6087d0281.png" width="400" height="200">
+<img src="https://user-images.githubusercontent.com/65310634/231273357-d9325c70-74c7-45a5-b839-b5bc50726710.png" width="400" height="200">
+
+
+
+
