@@ -22,4 +22,14 @@
 <img src="https://user-images.githubusercontent.com/65310634/231276445-ba5c1d53-7ddf-4f1b-a154-68a2d26a4056.png" width="400" height="200">
 
 
+***
+
+### ARRAYS QUADRADOS
+<img src="https://user-images.githubusercontent.com/65310634/231276770-93ffef54-2304-44a1-b649-268d09d31859.png" width="400" height="200">
+<img src="https://user-images.githubusercontent.com/65310634/231276801-14ec0eb2-4b13-47f9-9b8d-5b0a62c26ddf.png" width="400" height="200">
+<img src="https://user-images.githubusercontent.com/65310634/231276867-d399f646-9ba1-4fe8-bfd9-084cbb5eec08.png" width="400" height="200">
+
+
+
+
 
