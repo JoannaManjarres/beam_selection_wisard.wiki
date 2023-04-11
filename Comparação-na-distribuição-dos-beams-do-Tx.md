@@ -24,8 +24,9 @@
 
 ***
 ARRAYS QUADRADOS
+
 <img src="https://user-images.githubusercontent.com/65310634/231273278-bc9ed7da-715f-4b17-a20b-5240abce20af.png" width="400" height="200">
-<img src="https://user-images.githubusercontent.com/65310634/231273303-21d90e9a-f572-4fa5-ae8b-abd6087d0281.png" width="400" height="200">
+<img src="https://user-images.githubusercontent.com/65310634/231273751-fb8d1a18-c3ea-4ee3-9646-803aee43391e.png" width="400" height="200">
 <img src="https://user-images.githubusercontent.com/65310634/231273357-d9325c70-74c7-45a5-b839-b5bc50726710.png" width="400" height="200">
 
 
