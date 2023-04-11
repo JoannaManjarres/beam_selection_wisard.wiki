@@ -1,0 +1,16 @@
+![Histogram_dos_Beams_rx_ALL_train](https://user-images.githubusercontent.com/65310634/231275163-40861190-2283-48ca-b211-2b1a7fec45ab.png)
+![Histogram_dos_Beams_rx_ALL_train](https://user-images.githubusercontent.com/65310634/231275192-49196758-a034-4d40-bea4-95cabe88ce96.png)
+![Histogram_dos_Beams_rx_ALL_train](https://user-images.githubusercontent.com/65310634/231275205-648223c2-70c7-4f67-b2ea-982d5d6754d1.png)
+
+***
+
+![Histogram_dos_Beams_rx_ALL_train](https://user-images.githubusercontent.com/65310634/231275276-202f3854-58c5-4130-b847-8a18e6504d5f.png)
+![Histogram_dos_Beams_rx_ALL_train](https://user-images.githubusercontent.com/65310634/231275303-c9ebac5a-fa43-4d02-8f86-cd36a3df5f50.png)
+![Histogram_dos_Beams_rx_ALL_train](https://user-images.githubusercontent.com/65310634/231275319-33e4d7a6-45b9-4dbf-9626-3e2fe58c62b8.png)
+
+
+***
+
+![Histogram_dos_Beams_rx_ALL_train](https://user-images.githubusercontent.com/65310634/231275367-4929ea96-2d08-4717-a475-6c8d48b4705a.png)
+![Histogram_dos_Beams_rx_ALL_train](https://user-images.githubusercontent.com/65310634/231275389-f0fe3f64-86ac-4731-8850-d95ea88d4a47.png)
+![Histogram_dos_Beams_rx_ALL_train](https://user-images.githubusercontent.com/65310634/231275452-09871cd1-f930-4320-8021-6bf988b5c1bf.png)
