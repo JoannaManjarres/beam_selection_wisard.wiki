@@ -23,7 +23,7 @@
 <img src="https://user-images.githubusercontent.com/65310634/231013850-0e8984de-1c32-41ce-b4c8-34dcd9cc0acb.png" width="400" height="200">
 
 ***
-### ARRAYS QUADRADOS
+### ANTENAS RX-TX COM MESMO NUMERO DE ELEMENTOS
 
 <img src="https://user-images.githubusercontent.com/65310634/231273278-bc9ed7da-715f-4b17-a20b-5240abce20af.png" width="400" height="200">
 <img src="https://user-images.githubusercontent.com/65310634/231274084-1660e745-47fb-4f7e-9cd1-0592d8e2a019.png" width="400" height="200">
