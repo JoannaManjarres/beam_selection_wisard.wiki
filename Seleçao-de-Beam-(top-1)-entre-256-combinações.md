@@ -19,6 +19,6 @@ HISTOGRAMA DO DATASET COM CONEXAO NLOS
 
 RESULTADOS
 
-<img src="https://github.com/JoannaManjarres/beam_selection_wisard/assets/65310634/b8fd4ba5-9eff-46cf-853a-f3e181b12862" width="380" height="180">
-<img src="https://github.com/JoannaManjarres/beam_selection_wisard/assets/65310634/690ce3ef-dfdb-41d1-a4a2-2c90ced8e727" width="380" height="180">
-<img src="https://github.com/JoannaManjarres/beam_selection_wisard/assets/65310634/80ff24ca-7db0-40a7-b978-7c8abd2eafac" width="380" height="180">
+<img src="https://github.com/JoannaManjarres/beam_selection_wisard/assets/65310634/b8fd4ba5-9eff-46cf-853a-f3e181b12862" width="380" height="220">
+<img src="https://github.com/JoannaManjarres/beam_selection_wisard/assets/65310634/690ce3ef-dfdb-41d1-a4a2-2c90ced8e727" width="380" height="220">
+<img src="https://github.com/JoannaManjarres/beam_selection_wisard/assets/65310634/80ff24ca-7db0-40a7-b978-7c8abd2eafac" width="380" height="220">
