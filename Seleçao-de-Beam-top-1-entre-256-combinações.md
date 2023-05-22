@@ -1,8 +1,8 @@
 # Distribuição dos beams com configuração Rx/Tx [8X32]
 
 HISTOGRAMA DE TODO O DATASET
-![Histogram_dos_Beams_combinados_ALL_train](https://github.com/JoannaManjarres/beam_selection_wisard/assets/65310634/b620883b-fb7d-4628-8c62-3ef6457283db)
-![Histogram_dos_Beams_combinados_ALL_test](https://github.com/JoannaManjarres/beam_selection_wisard/assets/65310634/292e5ddc-de6f-42f9-9d5d-52e9f2f1ced3)
+<img src="https://github.com/JoannaManjarres/beam_selection_wisard/assets/65310634/b620883b-fb7d-4628-8c62-3ef6457283db" width="480" height="300">
+<img src="https://github.com/JoannaManjarres/beam_selection_wisard/assets/65310634/292e5ddc-de6f-42f9-9d5d-52e9f2f1ced3" width="480" height="300">
 
 HISTOGRAMA DO DATASET COM CONEXAO LOS
 ![Histogram_dos_Beams_combinados_LOS_train](https://github.com/JoannaManjarres/beam_selection_wisard/assets/65310634/0d783d5a-f4e3-440c-9dc0-6fc30a3e5956)
