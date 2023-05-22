@@ -23,6 +23,6 @@ RESULTADOS
 <img src="https://github.com/JoannaManjarres/beam_selection_wisard/assets/65310634/80ff24ca-7db0-40a7-b978-7c8abd2eafac" width="360" height="220">
 <img src="https://github.com/JoannaManjarres/beam_selection_wisard/assets/65310634/690ce3ef-dfdb-41d1-a4a2-2c90ced8e727" width="360" height="220">
 
-![acuracia_beam_selection_Combined_ 8X32 _coord_in_Qs_+_Lidar_ALL](https://github.com/JoannaManjarres/beam_selection_wisard/assets/65310634/dd66d274-e0b1-426e-ae81-649c0de4563e)
+<img src="https://github.com/JoannaManjarres/beam_selection_wisard/assets/65310634/dd66d274-e0b1-426e-ae81-649c0de4563e" width="400" height="400">
 
 
