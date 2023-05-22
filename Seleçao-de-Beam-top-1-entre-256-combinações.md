@@ -1,6 +1,7 @@
 # Distribuição dos beams com configuração Rx/Tx [8X32]
 
 HISTOGRAMA DE TODO O DATASET
+
 <img src="https://github.com/JoannaManjarres/beam_selection_wisard/assets/65310634/b620883b-fb7d-4628-8c62-3ef6457283db" width="480" height="300">
 <img src="https://github.com/JoannaManjarres/beam_selection_wisard/assets/65310634/292e5ddc-de6f-42f9-9d5d-52e9f2f1ced3" width="480" height="300">
 
