@@ -16,6 +16,9 @@ Assim, cada episodio da base de dados, pussui uma matriz Qs com as posicoes de T
 
 ![Screen Shot 2023-03-16 at 08 41 27](https://user-images.githubusercontent.com/65310634/225606291-836601dd-aa1d-4c25-9790-b8f1712053f8.png)
 
+#ANÁLISE DOS DADOS
+
+<img width="562" alt="Screenshot 2023-08-15 at 11 35 51" src="https://github.com/JoannaManjarres/beam_selection_wisard/assets/65310634/a6d12516-a193-4b51-bebe-7bc9966e2390">
 
 # PRE-PROCESSAMENTO DAS COORDENAS - MODIFICADO
 Neste pre-processamento as coordenadas de cada veículo também foram "transformadas" em metros, a diferenca da primeira proposta as coordenadas no exio X foram segregadas em duas Linhas, (vide a figura a seguir) as coordenadas no exio Y, foram arredondadas a números inteiros, chegando num valor máximo de 120. seendo assim esta nova matriz Qs possui um tamanho de [2X120] e a posição de cada vehículo esta representada por '1' dentro de dita matriz.
