@@ -4,7 +4,7 @@ Neste repositorio se realiza a seleção do indice do beam usando uma rede Neura
 
 <img width="562" alt="Screenshot 2023-08-15 at 11 35 51" src="https://github.com/JoannaManjarres/beam_selection_wisard/assets/65310634/a6d12516-a193-4b51-bebe-7bc9966e2390">
 
-.
+Distribuição das conexoes.
 
 <img src="https://github.com/JoannaManjarres/beam_selection_wisard/assets/65310634/5d164818-de0b-49ec-8305-871f1a3c085b" width="280" height="200"> 
 
